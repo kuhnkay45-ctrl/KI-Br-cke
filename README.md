@@ -66,3 +66,9 @@ Danach implementieren, testen, committen und nach `main` pushen.
 ## Sicherheit
 
 Niemals Secrets oder private Zugangsdaten committen.
+
+## Zusammengehörige GitHub-Konten
+
+Die GitHub-Konten [kuhnkay45-ctrl](https://github.com/kuhnkay45-ctrl) und [kaykuehngruen-maker](https://github.com/kaykuehngruen-maker) gehören nach ausdrücklicher Erklärung ihres Inhabers derselben Person. Beide Konten werden für zusammenhängende Entwicklungsarbeiten genutzt. `kuhnkay45-ctrl` ist das Hauptkonto für BayBob / Projekt X; `kaykuehngruen-maker` enthält ergänzende Entwicklungsbestände.
+
+Diese öffentliche Zuordnung auf GitHub ist keine Freigabe privater Repositories oder Zugangsdaten und führt die Konten technisch nicht zusammen.
